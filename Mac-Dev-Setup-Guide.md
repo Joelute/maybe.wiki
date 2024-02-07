@@ -57,6 +57,6 @@ Start by forking and then cloning the repo locally. Then run the following comma
 cd maybe
 cp .env.example .env
 bundle install
-rails db:setup
+bin/rails db:setup
 bin/dev
 ```

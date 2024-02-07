@@ -28,9 +28,18 @@ Now, install a Ruby version:
 rbenv install 3.3.0
 ```
 
-And finally, set this as your default Ruby version for your machine if desired:
+At this point, you _may_ run into issues as the Debian and Ubuntu repositories do not keep an updated version of `rbenv`. To solve this, you can install `ruby-build` with the following command:
+
+```
+cd "$(rbenv root)"/plugins/ruby-build && git pull
+```
+
+If you run into issues, please see the [troubleshooting guide](#troubleshooting) below.
+
+Once you have it working, install the Ruby version and set it as the default on your machine if desired:
 
 ```sh
+rbenv install 3.3.0
 rbenv global 3.3.0
 ```
 
@@ -61,6 +70,49 @@ Start by forking and then cloning the repo locally. Then run the following comma
 cd maybe
 cp .env.example .env
 bundle install
-rails db:setup
+bin/rails db:setup
 bin/dev
+```
+
+## Troubleshooting
+
+**_<u>I'm attempting to install version 3.3.0 of Ruby, but my terminal says version 3.3.0 is not available?<u>_**
+
+Run the following command to list the available versions of ruby that can be installed by the rbenv's ruby-build plugin.
+
+```sh
+rbenv install --list
+```
+
+If version '3.3.0' is not listed as one of the options within the displayed list, you may need to upgrade rbenv's ruby-build installation to gain access to Ruby Version 3.3.0. To update ruby-build, simply enter the following command:
+
+```sh
+cd "$(rbenv root)"/plugins/ruby-build && git pull
+```
+
+Run the --list command again to determine whether Ruby Version 3.3.0 can now be downloaded.
+
+**_<u>I've installed Ruby 3.3.0 via rbenv and set it as my default Ruby version. However, a different version of Ruby is still listed as my default?<u>_**
+
+If rbenv global 3.3.0 seems to run but doesn't change the Ruby version, your shell might be using a different ruby installation (such as one installed via _apt_). Confirm that you are using the rbenv managed version of ruby by running this command:
+
+```sh
+which ruby
+```
+
+When using rbenv, this command should usually list the home directory _/root/.rbenv/shims/ruby_ as the location of your ruby installation. If the command lists the _/usr/bin/ruby_ directory, or another separate directory, this likely means you are using an outside installation of ruby rather than the one managed by rbenv.
+
+To remedy this, add the following lines to the end of your /root/.bashrc file:
+
+```sh
+export PATH="/root/.rbenv/bin:$PATH"
+eval "$(rbenv init -)"
+```
+
+Save the file, reload your shell profile, and verify that you're using the rbenv managed ruby installation by running these commands:
+
+```sh
+source /root/.bashrc
+echo $PATH
+which ruby
 ```
