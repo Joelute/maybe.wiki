@@ -12,6 +12,143 @@ wsl --install -d Ubuntu
 
 Restart your computer as instructed, set your username and password, and run "Ubuntu" to use the WSL shell.
 
-## Follow Ubuntu Setup Guide
+## Install Ruby
 
-From here, you should be able to follow the [Linux setup guide](https://github.com/maybe-finance/maybe/wiki/Linux-Dev-Setup-Guide) to get started.
+You will need a Ruby version >=3 to run this project. Ideally, the latest version.
+
+We recommend installing `rbenv` using Homebrew with the following commands:
+
+```sh
+sudo apt-get update
+
+sudo apt-get install git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev
+
+sudo apt install rbenv
+
+rbenv init
+```
+
+Follow the instructions in your shell.
+
+Now, install a Ruby version:
+
+```sh
+rbenv install 3.3.0
+```
+
+At this point, you _may_ run into issues as the Debian and Ubuntu repositories do not keep an updated version of `rbenv`. To solve this, you can install `ruby-build` with the following command:
+
+```
+cd "$(rbenv root)"/plugins/ruby-build && git pull
+```
+
+If you run into issues, please see the [troubleshooting guide](#troubleshooting) below.
+
+Once you have it working, install the Ruby version and set it as the default on your machine if desired:
+
+```sh
+rbenv install 3.3.0
+rbenv global 3.3.0
+```
+
+Check your Ruby version:
+
+```sh
+ruby -v
+```
+
+## Install PostgreSQL
+
+Install Postgres and start it as a service:
+
+```sh
+sudo apt install postgresql libpq-dev
+
+sudo service postgresql start
+```
+
+## Start the Project
+
+Start by forking and then cloning the repo locally. Then run the following commands to start the app:
+
+```sh
+cd maybe
+cp .env.example .env
+bundle install
+bin/rails db:setup
+bin/dev
+```
+
+## Troubleshooting
+
+### rbenv doesn't show latest version of Ruby
+
+**_<u>I'm attempting to install version 3.3.0 of Ruby, but my terminal says version 3.3.0 is not available?<u>_**
+
+Run the following command to list the available versions of ruby that can be installed by the rbenv's ruby-build plugin.
+
+```sh
+rbenv install --list
+```
+
+If version '3.3.0' is not listed as one of the options within the displayed list, you may need to upgrade rbenv's ruby-build installation to gain access to Ruby Version 3.3.0. To update ruby-build, simply enter the following command:
+
+```sh
+cd "$(rbenv root)"/plugins/ruby-build && git pull
+```
+
+Run the --list command again to determine whether Ruby Version 3.3.0 can now be downloaded.
+
+### Cannot set default Ruby version
+
+**_<u>I've installed Ruby 3.3.0 via rbenv and set it as my default Ruby version. However, a different version of Ruby is still listed as my default?<u>_**
+
+If rbenv global 3.3.0 seems to run but doesn't change the Ruby version, your shell might be using a different ruby installation (such as one installed via _apt_). Confirm that you are using the rbenv managed version of ruby by running this command:
+
+```sh
+which ruby
+```
+
+When using rbenv, this command should usually list the home directory _/root/.rbenv/shims/ruby_ as the location of your ruby installation. If the command lists the _/usr/bin/ruby_ directory, or another separate directory, this likely means you are using an outside installation of ruby rather than the one managed by rbenv.
+
+To remedy this, add the following lines to the end of your /root/.bashrc file:
+
+```sh
+export PATH="/root/.rbenv/bin:$PATH"
+eval "$(rbenv init -)"
+```
+
+Save the file, reload your shell profile, and verify that you're using the rbenv managed ruby installation by running these commands:
+
+```sh
+source /root/.bashrc
+echo $PATH
+which ruby
+```
+
+### Postgres Permission Errors when running app
+
+For `rails/bin db:setup` to work properly, you _may_ have to provision a Postgres user:
+
+```
+CREATE USER maybe WITH PASSWORD 'postgres';
+-- more granular permissions would probably work, but this is just for local dev
+ALTER USER maybe WITH SUPERUSER;
+```
+
+Then, update `POSTGRES_USER` in `.env` to equal `maybe`.
+
+### Foreman not found
+
+```
+$ bin/dev
+bin/dev: 16: exec: foreman: not found
+```
+
+Run the following command to fix this:
+
+```
+rbenv rehash
+```
+
+This will reshim existing gems.

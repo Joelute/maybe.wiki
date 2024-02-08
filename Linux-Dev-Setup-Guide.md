@@ -76,6 +76,8 @@ bin/dev
 
 ## Troubleshooting
 
+### rbenv doesn't show latest version of Ruby
+
 **_<u>I'm attempting to install version 3.3.0 of Ruby, but my terminal says version 3.3.0 is not available?<u>_**
 
 Run the following command to list the available versions of ruby that can be installed by the rbenv's ruby-build plugin.
@@ -91,6 +93,8 @@ cd "$(rbenv root)"/plugins/ruby-build && git pull
 ```
 
 Run the --list command again to determine whether Ruby Version 3.3.0 can now be downloaded.
+
+### Cannot set default Ruby version
 
 **_<u>I've installed Ruby 3.3.0 via rbenv and set it as my default Ruby version. However, a different version of Ruby is still listed as my default?<u>_**
 
