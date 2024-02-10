@@ -133,6 +133,13 @@ echo $PATH
 which ruby
 ```
 
+If this still does not show the correct version, you may need to run the following commands to avoid conflicting binaries:
+
+```
+rbenv local --unset
+rbenv shell --unset
+```
+
 ### Postgres Permission Errors when running app
 
 For `rails/bin db:setup` to work properly, you _may_ have to provision a Postgres user:
