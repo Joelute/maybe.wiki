@@ -57,6 +57,13 @@ Check your Ruby version:
 ruby -v
 ```
 
+If this still does not show the correct version, you may need to run the following commands to avoid conflicting binaries:
+
+```
+rbenv local --unset
+rbenv shell --unset
+```
+
 ## Install PostgreSQL
 
 Install Postgres and start it as a service:
