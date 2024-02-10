@@ -124,3 +124,11 @@ source /root/.bashrc
 echo $PATH
 which ruby
 ```
+
+If everything looks fine but the wrong version of Ruby is still installed, you may need to run the following commands to avoid conflicting binaries:
+
+```
+rbenv local --unset
+rbenv shell --unset
+```
+
