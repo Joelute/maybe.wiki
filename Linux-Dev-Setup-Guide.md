@@ -80,6 +80,28 @@ bin/dev
 
 ## Troubleshooting
 
+### Postgres user authentication issues
+
+Make sure you have a user setup:
+
+```
+sudo -i -u postgres
+psql
+\password postgres
+<follow instructions to set password for 'postgres' user
+exit
+exit
+```
+
+And make sure to add the newly created user to `.env`:
+
+```
+# Database Configuration
+DB_HOST=localhost
+POSTGRES_PASSWORD=<new password>
+POSTGRES_USER=postgres
+```
+
 ### rbenv doesn't show latest version of Ruby
 
 **_<u>I'm attempting to install version 3.3.0 of Ruby, but my terminal says version 3.3.0 is not available?<u>_**
