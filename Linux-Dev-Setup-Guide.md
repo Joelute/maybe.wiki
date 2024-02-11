@@ -132,3 +132,12 @@ rbenv local --unset
 rbenv shell --unset
 ```
 
+### Linux console cannot find or execute shell scripts
+
+You'll probably need to set your Git config:
+
+```
+git config --global core.autocrlf false
+```
+
+Please see [this explanation](https://github.com/maybe-finance/maybe/issues/439) for more detail.
