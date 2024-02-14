@@ -16,21 +16,23 @@ Restart your computer as instructed, set your username and password, and run "Ub
 
 You will need a Ruby version >=3 to run this project. Ideally, the latest version.
 
-We recommend installing `rbenv` using Homebrew with the following commands:
+First, update package repository and install dependencies:
 
 ```sh
 sudo apt-get update
 
 sudo apt-get install git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev
-
-sudo apt install rbenv
-
-rbenv init
 ```
 
-Follow the instructions in your shell.
+Now, install `rbenv`:
 
-Now, install a Ruby version:
+```
+git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+echo 'eval "$(~/.rbenv/bin/rbenv init - bash)"' >> ~/.bashrc
+git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build
+```
+
+Restart your shell for changes to take effect.  Then, install a Ruby version:
 
 ```sh
 rbenv install 3.3.0
