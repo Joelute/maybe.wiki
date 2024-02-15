@@ -108,51 +108,39 @@ Since we didn't implement this in 1.0, we'll need to build it fresh. Here are so
 
 You can't have "10 monies". 10 USD is very different than 10 CAD. To determine value of money, we need to store:
 
-- `amount` - stored in _minor currency units_ (e.g. for USD, we'd store `100` "cents" to represent $1.00). Generally, a `BigInt` type is good here as it is large enough for any currency (think cryptocurrencies that have minted an extremely high number of coins).
+- `amount` - stored as a Decimal(19,4)
 - `currency` - the ISO currency code
 
-By having both pieces of information, we can integrate directly with libraries like `money-rails` to seamlessly convert in/out of minor currency units, do formatting, and with "bolt on" an exchange rate system via something like [Open Exchange Rates](https://openexchangerates.org/).
+By having both pieces of information, we can easily convert values from one currency to another and support a multi-currency app.
 
 ##### Signage of Money
 
-Some approaches talk about storing all amounts as positive numbers and add a separate `INFLOW/OUTFLOW` field.
+The _simplest_ approach to determine whether an amount is an "inflow" or "outflow" is to store money as signed values (both negative and positive).
 
-The _simpler_ approach is to just store money as signed values (both negative and positive).
+With this approach, a positive value is an "inflow" and a negative value is an "outflow".  This can also be applied as a concept to the `Account` level.
 
-With this approach, a positive value is an "inflow" and a negative value is an "outflow".
-
-Depending on `Account.type`, this will either increase or decrease the value of the account (i.e. "debits" and "credits"):
-
-- Checking Account
-  - Positive value _increases_ account value
-  - Negative value _decreases_ account value
-- Credit Card Account
-  - Positive value _decreases_ account value (a "payment" made to account)
-  - Negative value _increases_ account value (i.e. "spending" with your CC)
+- Account Level
+  - Checking Account Balance
+    - A positive balance means the user "has money"
+    - A negative balance means the user "owes money"
+  - Credit Card Account Balance
+    - A positive balance means the user "owes money" (i.e. has a credit balance)
+    - A negative balance means the user "has money" (i.e. has "overpaid" their balance)
+- Transaction Level
+  - Checking Account Transaction
+    - Positive value _increases_ account value
+    - Negative value _decreases_ account value
+  - Credit Card Account Transaction
+    - Positive value _decreases_ account value (a "payment" made to account)
+    - Negative value _increases_ account value (i.e. "spending" with your CC)
 
 ##### Formatting Money in the UI
 
-A "default currency" should likely be set at either the `User` or `Family` level. An obvious default here would be `USD`.
+A "default currency" should likely be set at the `Family` level. An obvious default here would be `USD`.
 
 For something like a net-worth graph where there _could_ be transactions with multiple currency types, we'll need a way to determine what "default" currency to show the graph in.
 
 For something like a _transaction_, the formatting is simpler because we just use what's stored in the DB for that individual transaction.
-
-The `money-rails` gem makes this much easier:
-
-```rb
-# Directly integrates to model
-class Account < ApplicationRecord
-  # Easy conversion in and out of minor currency units
-  monetize :balance_cents, as: "balance", with_currency: :currency
-end
-
-# Mutates both `amount` and `currency` fields in one line
-account = Account.create(balance: Money.new(50000, "GBP")) # £500.00
-
-# Easy formatting in the view:
-<%= account.balance.format %> <!-- Output will be something like: $10.00 -->
-```
 
 #### Concept #4: Transactions "Command Center"
 
