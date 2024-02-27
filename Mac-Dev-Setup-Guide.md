@@ -49,6 +49,14 @@ brew install postgresql
 brew services start postgresql
 ```
 
+### Setup user
+
+On a fresh installation of Postgres, a user, `postgres` will be available.  If this is not the case (due to a prior installation of PG or other reasons), you can create the user with the following command:
+
+```
+createuser -s postgres
+```
+
 ## Start the Project
 
 Start by forking and then cloning the repo locally. Then run the following commands to start the app:
