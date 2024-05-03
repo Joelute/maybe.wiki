@@ -6,7 +6,7 @@ This guide is specifically for `Ubuntu 22.04`. If you are using another distro (
 
 ## Install Ruby
 
-You will need a Ruby version >=3 to run this project. Ideally, the latest version.
+You will need a Ruby version `3.3.1` to run this project.
 
 First, update package repository and install dependencies:
 
@@ -27,7 +27,7 @@ git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-b
 Restart your shell for changes to take effect.  Then, install a Ruby version:
 
 ```sh
-rbenv install 3.3.0
+rbenv install 3.3.1
 ```
 
 At this point, you _may_ run into issues as the Debian and Ubuntu repositories do not keep an updated version of `rbenv`. To solve this, you can install `ruby-build` with the following command:
@@ -41,8 +41,8 @@ If you run into issues, please see the [troubleshooting guide](#troubleshooting)
 Once you have it working, install the Ruby version and set it as the default on your machine if desired:
 
 ```sh
-rbenv install 3.3.0
-rbenv global 3.3.0
+rbenv install 3.3.1
+rbenv global 3.3.1
 ```
 
 Check your Ruby version:
@@ -114,7 +114,7 @@ Run the following command to list the available versions of ruby that can be ins
 rbenv install --list
 ```
 
-If version '3.3.0' is not listed as one of the options within the displayed list, you may need to upgrade rbenv's ruby-build installation to gain access to Ruby Version 3.3.0. To update ruby-build, simply enter the following command:
+If version '3.3.1' is not listed as one of the options within the displayed list, you may need to upgrade rbenv's ruby-build installation to gain access to Ruby Version 3.3.1. To update ruby-build, simply enter the following command:
 
 ```sh
 cd "$(rbenv root)"/plugins/ruby-build && git pull
@@ -124,9 +124,9 @@ Run the --list command again to determine whether Ruby Version 3.3.0 can now be 
 
 ### Cannot set default Ruby version
 
-**_<u>I've installed Ruby 3.3.0 via rbenv and set it as my default Ruby version. However, a different version of Ruby is still listed as my default?<u>_**
+**_<u>I've installed Ruby 3.3.1 via rbenv and set it as my default Ruby version. However, a different version of Ruby is still listed as my default?<u>_**
 
-If rbenv global 3.3.0 seems to run but doesn't change the Ruby version, your shell might be using a different ruby installation (such as one installed via _apt_). Confirm that you are using the rbenv managed version of ruby by running this command:
+If rbenv global 3.3.1 seems to run but doesn't change the Ruby version, your shell might be using a different ruby installation (such as one installed via _apt_). Confirm that you are using the rbenv managed version of ruby by running this command:
 
 ```sh
 which ruby
