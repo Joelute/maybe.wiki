@@ -24,13 +24,13 @@ Follow the instructions in your shell.
 Now, install a Ruby version:
 
 ```sh
-rbenv install 3.3.0
+rbenv install 3.3.1
 ```
 
 And finally, set this as your default Ruby version for your machine if desired:
 
 ```sh
-rbenv global 3.3.0
+rbenv global 3.3.1
 ```
 
 Check your Ruby version:
