@@ -10,7 +10,7 @@ If you don't already have it, install [Homebrew](https://brew.sh/). You can run 
 
 ## Install Ruby
 
-You will need a Ruby version >=3 to run this project. Ideally, the latest version.
+You will need Ruby version `3.3.1` to run this project.
 
 We recommend installing `rbenv` using Homebrew with the following commands:
 
