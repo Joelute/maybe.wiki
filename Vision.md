@@ -115,24 +115,18 @@ By having both pieces of information, we can easily convert values from one curr
 
 ##### Signage of Money
 
-The _simplest_ approach to determine whether an amount is an "inflow" or "outflow" is to store money as signed values (both negative and positive).
+There are two important conventions used in the Maybe app:
 
-With this approach, a positive value is an "inflow" and a negative value is an "outflow".  This can also be applied as a concept to the `Account` level.
-
-- Account Level
-  - Checking Account Balance
-    - A positive balance means the user "has money"
-    - A negative balance means the user "owes money"
-  - Credit Card Account Balance
-    - A positive balance means the user "owes money" (i.e. has a credit balance)
-    - A negative balance means the user "has money" (i.e. has "overpaid" their balance)
-- Transaction Level
-  - Checking Account Transaction
-    - Positive value _increases_ account value
-    - Negative value _decreases_ account value
-  - Credit Card Account Transaction
-    - Positive value _decreases_ account value (a "payment" made to account)
-    - Negative value _increases_ account value (i.e. "spending" with your CC)
+- Account Balance Convention
+  - For `asset` accounts
+    - A positive balance for an `asset` account means "I have money"
+    - A negative balance for an `asset` account means "I've overdrafted (and owe) money"
+  - For `liability` accounts
+    - A positive balance for a `liability` account (i.e. credit card) means "I owe money" (credit balance)
+    - A negative balance for a `liability` account (i.e. credit card) means "I've overpaid my credit and the bank owes me money"
+- Transaction Amount Convention
+  - A negative transaction amount represents an _inflow_ to the account
+  - A positive transaction amount represents an _outflow_ from the account
 
 ##### Formatting Money in the UI
 
