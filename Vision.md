@@ -128,6 +128,8 @@ There are two important conventions used in the Maybe app:
   - A negative transaction amount represents an _inflow_ to the account
   - A positive transaction amount represents an _outflow_ from the account
 
+These conventions are in line with popular data providers such as Plaid (see [account](https://plaid.com/docs/api/products/balance/#accounts-balance-get-response-accounts-balances-current) and [transaction](https://plaid.com/docs/api/products/transactions/#transactions-get-response-transactions-amount) docs)
+
 ##### Formatting Money in the UI
 
 A "default currency" should likely be set at the `Family` level. An obvious default here would be `USD`.
