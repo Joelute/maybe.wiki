@@ -16,17 +16,9 @@ To get started as a contributor, read the following in order:
 2. [Read our "Contributing Effectively" guide](https://github.com/maybe-finance/maybe/wiki/How-to-Contribute-Effectively-to-this-Project)
 3. [Read our Contributor Rules and Instructions](https://github.com/maybe-finance/maybe/blob/main/CONTRIBUTING.md)
 
-## What to Contribute?
+## Project Management and Release Cycle
 
-For the 10,000-foot overview, [read the vision](https://github.com/maybe-finance/maybe/wiki/vision).  For some quick guidelines, here are a few ideas to help get started:
-
-- Full features that align with the Vision are welcomed
-- Early on, we are aggressively _limiting_:
-  - Additional Gems
-  - Additional CI/CD processes
-  - Anything that adds complexity or overhead that is not 100% necessary
-- Testing is welcomed, but 100% code coverage is not a priority.
-- We favor simplicity over optionality (i.e. the less decision fatigue a dev has, the better)
+To learn more about how we plan the Roadmap, work on projects, and release new versions of Maybe, please check out the [Project Management and Release Cycle Guide](https://github.com/maybe-finance/maybe/wiki/Project-Management-and-Release-Cycle)
 
 ## We are a WIP!
 
