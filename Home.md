@@ -8,12 +8,13 @@ Welcome to Maybe. We're glad you're here!
 
 ## How to Contribute
 
-We are in the early days of a rebuild in Ruby on Rails right now.
+If you have questions, [open a discussion](https://github.com/maybe-finance/maybe/discussions/new?category=general).
 
-To be an effective contributor at this point, you will need two things:
+To get started as a contributor, read the following in order:
 
 1. [Read our Vision](https://github.com/maybe-finance/maybe/wiki/vision)
-2. An open mind and a high level of autonomy to identify high-value contributions that get us closer to the vision of a "OSS Personal Finance OS"
+2. [Read our "Contributing Effectively" guide](https://github.com/maybe-finance/maybe/wiki/How-to-Contribute-Effectively-to-this-Project)
+3. [Read our Contributor Rules and Instructions](https://github.com/maybe-finance/maybe/blob/main/CONTRIBUTING.md)
 
 ## What to Contribute?
 
