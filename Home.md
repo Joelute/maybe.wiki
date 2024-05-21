@@ -1,10 +1,9 @@
 Welcome to Maybe. We're glad you're here!
 
-## Contributors TL;DR
+## TL;DR
 
 - Why are we a Rails app now? [Read this](https://x.com/Shpigford/status/1753188910304301260?s=20)
-- How can I start contributing? [Read this](#how-to-contribute)
-- Have an unanswered question? [Join our Discord](https://link.maybe.co/discord)
+- Have an unanswered question? [Join our Discord](https://link.maybe.co/discord) or [open a Discussion](https://github.com/maybe-finance/maybe/discussions/new?category=general)
 
 ## How to Contribute
 
