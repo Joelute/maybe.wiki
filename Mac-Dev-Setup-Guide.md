@@ -49,6 +49,14 @@ brew install postgresql
 brew services start postgresql
 ```
 
+## Install other dependencies
+
+The app uses `ActiveStorage`, which requires some 3rd party libraries to be installed on your system.  For the app to work properly, you'll need to install `libvips`:
+
+```
+brew install vips
+```
+
 ### Setup user
 
 On a fresh installation of Postgres, a user, `postgres` will be available.  If this is not the case (due to a prior installation of PG or other reasons), you can create the user with the following command:
