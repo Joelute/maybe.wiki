@@ -68,6 +68,14 @@ sudo apt install postgresql libpq-dev
 sudo service postgresql start
 ```
 
+## Install other dependencies
+
+The app uses `ActiveStorage`, which requires some 3rd party libraries to be installed on your system.  For the app to work properly, you'll need to install `libvips`:
+
+```
+sudo apt install libvips
+```
+
 ## Start the Project
 
 Start by forking and then cloning the repo locally. Then run the following commands to start the app:
