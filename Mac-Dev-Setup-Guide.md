@@ -10,7 +10,7 @@ If you don't already have it, install [Homebrew](https://brew.sh/). You can run 
 
 ## Install Ruby
 
-You will need Ruby version `3.3.1` to run this project.
+Find the [required Ruby version here](https://github.com/maybe-finance/maybe/blob/main/.ruby-version).
 
 We recommend installing `rbenv` using Homebrew with the following commands:
 
@@ -24,13 +24,13 @@ Follow the instructions in your shell.
 Now, install a Ruby version:
 
 ```sh
-rbenv install 3.3.1
+rbenv install <required-ruby-version>
 ```
 
 And finally, set this as your default Ruby version for your machine if desired:
 
 ```sh
-rbenv global 3.3.1
+rbenv global <required-ruby-version>
 ```
 
 Check your Ruby version:
