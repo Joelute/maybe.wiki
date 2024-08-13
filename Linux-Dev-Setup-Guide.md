@@ -6,7 +6,7 @@ This guide is specifically for `Ubuntu 22.04`. If you are using another distro (
 
 ## Install Ruby
 
-You will need a Ruby version `3.3.1` to run this project.
+Find the [required Ruby version here](https://github.com/maybe-finance/maybe/blob/main/.ruby-version).
 
 First, update package repository and install dependencies:
 
@@ -27,7 +27,7 @@ git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-b
 Restart your shell for changes to take effect.  Then, install a Ruby version:
 
 ```sh
-rbenv install 3.3.1
+rbenv install <required-ruby-version>
 ```
 
 At this point, you _may_ run into issues as the Debian and Ubuntu repositories do not keep an updated version of `rbenv`. To solve this, you can install `ruby-build` with the following command:
@@ -41,8 +41,8 @@ If you run into issues, please see the [troubleshooting guide](#troubleshooting)
 Once you have it working, install the Ruby version and set it as the default on your machine if desired:
 
 ```sh
-rbenv install 3.3.1
-rbenv global 3.3.1
+rbenv install <required-ruby-version>
+rbenv global <required-ruby-version>
 ```
 
 Check your Ruby version:
