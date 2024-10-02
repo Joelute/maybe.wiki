@@ -18,11 +18,11 @@ We are defining a "project" as:
 
 ## Milestones, Releases, Packages
 
-- A "milestone" maps 1:1 with a "release" tag. For example, `v0.2.0-alpha` is a milestone we work towards that will eventually be released.
+- A "milestone" maps 1:1 with a "release" tag. For example, `v0.1.0` is a milestone we work towards that will eventually be released.
 - A milestone will include cherry-picked issues across one or more projects.
 - During this alpha phase of development, we will generally be using the following tagging convention:
-  - `v0.X.0-alpha` - a "milestone"
-  - `v0.X.0-alpha.X` - an _iteration_ towards a milestone. For example, `v0.1.0-alpha.1` -> `v0.1.0-alpha.2` -> `v0.2.0-alpha` (milestone)
+  - `v0.X.0` - a "milestone"
+  - `v0.X.0-alpha.X` - an _iteration_ towards a milestone. For example, `v0.1.0-alpha.1` -> `v0.1.0-alpha.2` -> `v0.1.0` (milestone)
   - `v1.0.0` will be our first "general release" (stable)
 
 Relevant links:
