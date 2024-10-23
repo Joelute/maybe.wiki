@@ -2,19 +2,7 @@ We're in "test mode" with the project management side of things, so everything h
 
 ## Roadmap
 
-You can find the [roadmap here](https://github.com/orgs/maybe-finance/projects/13).
-
-This is a high-level overview of where the project is going in the near term. Due to the early stage of this project, all timelines are best guesses and subject to change.
-
-## Projects
-
-You can find all of our [currently active projects here](https://github.com/orgs/maybe-finance/projects?query=is:open).
-
-We are defining a "project" as:
-
-- Example: "Transaction Management"
-- A group of ideas/issues related to a single "module" of the app
-- Some projects will be ongoing with no due date; others will be highly specific within a short timeframe
+We are currently working on a roadmap for our users to reference.  We will update this guide when it is available.
 
 ## Milestones, Releases, Packages
 
@@ -24,12 +12,6 @@ We are defining a "project" as:
   - `v0.X.0` - a "milestone"
   - `v0.X.0-alpha.X` - an _iteration_ towards a milestone. For example, `v0.1.0-alpha.1` -> `v0.1.0-alpha.2` -> `v0.1.0` (milestone)
   - `v1.0.0` will be our first "general release" (stable)
-
-Relevant links:
-
-- [Milestones](https://github.com/maybe-finance/maybe/milestones)
-- [Releases](https://github.com/maybe-finance/maybe/releases) 
-- [Packages](https://github.com/maybe-finance/maybe/pkgs/container/maybe)
 
 ## How to request features
 
