@@ -1,5 +1,9 @@
 This roadmap will hopefully serve as a way to see just how much is in the works in the short and mid term, as well as provide some things to look forward to.
 
+Have an idea, integration suggestion, or see something that can be improved? 
+
+Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
+
 ## In Progress
 
 - AI assistant
@@ -37,8 +41,3 @@ This roadmap will hopefully serve as a way to see just how much is in the works 
 - Custom views & widgets
 - Crypto integrations
 - Account-level insights and projection
-
-
-Have an idea, integration suggestion, or see something that can be improved? 
-
-Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
