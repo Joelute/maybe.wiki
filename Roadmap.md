@@ -1,4 +1,4 @@
-The product you see today isn’t the product we ultimately envision, but to get to end point, we have to have a starting point. This roadmap will hopefully serve as a way to see just how much is in the works in the short and mid term, as well as provide some things to look forward to.
+This roadmap will hopefully serve as a way to see just how much is in the works in the short and mid term, as well as provide some things to look forward to.
 
 ## In Progress
 
