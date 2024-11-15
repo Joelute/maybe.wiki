@@ -21,11 +21,8 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 
 ## Planned
 
-- 2FA / Oauth
-- Maybe API 
+- 2FA / Oauth 
 - Global search
-- Mobile app
-- Additional data sources (i.e. Yahoo Finance, Open Banking, etc.)
 - Dark / light mode
 - Demo mode
 - I18n translations to the app
@@ -34,6 +31,9 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 
 ## Considering
 
+- Maybe API
+- Additional data sources (i.e. Yahoo Finance, Open Banking, etc.)
+- Mobile app
 - Manually importing security prices for missing securities
 - EU banking providers
 - Vault
