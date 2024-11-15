@@ -41,4 +41,4 @@ This roadmap will hopefully serve as a way to see just how much is in the works 
 
 Have an idea, integration suggestion, or see something that can be improved? 
 
-Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know
+Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
