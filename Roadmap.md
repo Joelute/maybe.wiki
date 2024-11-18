@@ -27,6 +27,9 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 - Demo mode
 - I18n translations to the app
 - Design system update
+- Crypto integrations
+- Custom views & widgets
+- Account-level insights
 
 
 ## Considering
@@ -38,6 +41,4 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 - EU banking providers
 - Vault
 - Other mini apps/tools like forecasting, investing, debt, benchmarking, estate planning, taxes
-- Custom views & widgets
-- Crypto integrations
-- Account-level insights and projection
+- Forecasting and projections
