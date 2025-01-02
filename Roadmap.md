@@ -7,14 +7,12 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 ## In Progress
 
 - AI assistant
-- Plaid integration
 - Budgeting app
 - Investment portfolios
 
 ## Up next
 
 - Recurring/future transactions
-- Subcategories
 - More color options for categories
 - Additional bulk editing tools
 - Transaction rules engine
