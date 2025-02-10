@@ -7,19 +7,17 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 ## In Progress
 
 - AI assistant
-- Budgeting app
 - Investment portfolios
+- Transaction rules engine
 
 ## Up next
 
 - Recurring/future transactions
-- More color options for categories
 - Additional bulk editing tools
-- Transaction rules engine
 
 ## Planned
 
-- 2FA / Oauth 
+- User-specific views within Family
 - Global search
 - Dark / light mode
 - Demo mode
@@ -28,7 +26,6 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 - Crypto integrations
 - Custom views & widgets
 - Account-level insights
-
 
 ## Considering
 
@@ -40,3 +37,14 @@ Join our [Discord](https://discord.com/invite/wQGJYDJQHg) and let us know.
 - Vault
 - Other mini apps/tools like forecasting, investing, debt, benchmarking, estate planning, taxes
 - Forecasting and projections
+
+## Completed 🎉 
+
+*Note: the current app has far more features than listed below.  These are just a list of completed items since we started tracking the roadmap.*
+
+- Basic account flows
+- Transactions view
+- Tags, merchants, categories and subcategories
+- Basic investment views
+- Budgeting app
+- 2FA
