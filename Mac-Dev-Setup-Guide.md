@@ -39,14 +39,15 @@ Check your Ruby version:
 ruby -v
 ```
 
-## Install PostgreSQL
+## Install background services
 
-Install Postgres and start it as a service:
+Install Postgres and Redis and start it as a service:
 
 ```sh
-brew install postgresql
+brew install postgresql redis
 
 brew services start postgresql
+brew services start redis
 ```
 
 ## Install other dependencies
